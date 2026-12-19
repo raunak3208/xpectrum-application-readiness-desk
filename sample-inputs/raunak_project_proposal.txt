@@ -1,0 +1,22 @@
+PROJECT PROPOSAL
+Agentic AI Backend Orchestrator for Autonomous System Architecture
+
+Applicant: Raunak Kumar Jha
+Institution: Indian Institute of Information Technology Kottayam
+Scholarship ID: SCH-2027-GENAI-AGENTIC
+
+Summary:
+I propose building a modular, fault-tolerant backend framework for multi-agent Generative AI systems. The architecture uses event-driven worker queues, structured tool-calling pipelines, and state-machine orchestration to allow autonomous agents to plan, execute, and verify complex backend tasks reliably.
+
+Core Interests Addressed:
+1. Generative AI and Agentic AI systems
+2. High-throughput backend development
+3. Scalable system architecture and observability
+
+Objectives:
+1. Design a deterministic tool-execution layer for agentic workflows.
+2. Implement human-in-the-loop approval gates for high-risk tool actions.
+3. Benchmark latency, retry handling, and evidence traceability over 12 months.
+
+Timeline: 10 months.
+Estimated Budget: INR 1,20,000 for cloud compute and vector storage.

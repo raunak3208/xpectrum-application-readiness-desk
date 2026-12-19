@@ -1,0 +1,14 @@
+LETTER OF RECOMMENDATION
+
+To the Scholarship Selection Committee,
+
+I am writing to strongly recommend Raunak Kumar Jha, a 3rd-year B.Tech Computer Science student at the Indian Institute of Information Technology Kottayam, for this scholarship.
+
+Raunak has shown exceptional aptitude in Generative AI, agentic AI workflows, backend development, and system architecture. He builds practical, well-structured systems and understands how to combine AI models with reliable backend logic and human oversight.
+
+I am confident he will make strong contributions to this program.
+
+Sincerely,
+Dr. Rajesh Nair
+Associate Professor, Department of Computer Science
+Indian Institute of Information Technology Kottayam
