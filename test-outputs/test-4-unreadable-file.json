@@ -1,0 +1,117 @@
+{
+  "requirements": [
+    {
+      "requirementId": "REQ-01",
+      "title": "Graduation year must be 2027",
+      "status": "met",
+      "reasonCode": "VERIFIED",
+      "evidenceIds": [
+        "EV-001",
+        "EV-TR-2027"
+      ],
+      "missingItemIds": [],
+      "followUpQuestionIds": []
+    },
+    {
+      "requirementId": "REQ-02",
+      "title": "Project proposal attached and readable",
+      "status": "unclear",
+      "reasonCode": "EXTRACTION_FAILED",
+      "evidenceIds": [],
+      "missingItemIds": [],
+      "followUpQuestionIds": [
+        "Q-01"
+      ]
+    },
+    {
+      "requirementId": "REQ-03",
+      "title": "Reference letter attached and readable",
+      "status": "missing",
+      "reasonCode": "REQUIRED_DOCUMENT_NOT_UPLOADED",
+      "evidenceIds": [],
+      "missingItemIds": [
+        "MI-01"
+      ],
+      "followUpQuestionIds": [
+        "Q-02"
+      ]
+    }
+  ],
+  "missingItems": [
+    {
+      "itemId": "MI-01",
+      "requirementId": "REQ-03",
+      "item": "Reference letter",
+      "fileRef": null,
+      "reason": "required_document_not_uploaded"
+    }
+  ],
+  "followUpQuestions": [
+    {
+      "questionId": "Q-01",
+      "requirementId": "REQ-02",
+      "fileRefs": [
+        "FILE-PROJECTPROPOSAL"
+      ],
+      "question": "Your project proposal file could not be read. Please re-upload a readable PDF or DOCX.",
+      "reason": "extraction_failed",
+      "blocking": true
+    },
+    {
+      "questionId": "Q-02",
+      "requirementId": "REQ-03",
+      "fileRefs": [
+        "FORM-01"
+      ],
+      "question": "Please upload the required reference letter.",
+      "reason": "missing_required_document",
+      "blocking": true
+    }
+  ],
+  "riskFlags": [
+    {
+      "riskId": "RF-01",
+      "code": "EXTRACTION_FAILED",
+      "severity": "high",
+      "requirementIds": [
+        "REQ-02"
+      ],
+      "fileRefs": [
+        "FILE-PROJECTPROPOSAL"
+      ],
+      "message": "Project proposal file was uploaded but could not be read."
+    }
+  ],
+  "reviewStatus": "pending_review",
+  "reviewerNote": "Awaiting human reviewer approval. Automated checks are advisory only; this is not a selection decision.",
+  "evidence": [
+    {
+      "evidenceId": "EV-001",
+      "requirementId": "REQ-01",
+      "fileRef": "FORM-01",
+      "fileId": "form_submission",
+      "location": {
+        "type": "form_field",
+        "field": "graduationYear"
+      },
+      "excerpt": "2027",
+      "supports": "candidate",
+      "verified": true
+    },
+    {
+      "evidenceId": "EV-TR-2027",
+      "requirementId": "REQ-01",
+      "fileRef": "FILE-TRANSCRIPT",
+      "fileId": "file_0GRU9LN",
+      "location": {
+        "type": "text_offset",
+        "page": 1,
+        "startChar": 238,
+        "endChar": 242
+      },
+      "excerpt": "ar Expected Graduation Date: 2027",
+      "supports": "met",
+      "verified": true
+    }
+  ]
+}

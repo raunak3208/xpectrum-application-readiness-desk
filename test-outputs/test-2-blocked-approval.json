@@ -1,0 +1,136 @@
+{
+  "requirements": [
+    {
+      "requirementId": "REQ-01",
+      "title": "Graduation year must be 2027",
+      "status": "unclear",
+      "reasonCode": "CONFLICTING_RECORDS",
+      "evidenceIds": [
+        "EV-001",
+        "EV-TR-2028"
+      ],
+      "missingItemIds": [],
+      "followUpQuestionIds": [
+        "Q-01"
+      ]
+    },
+    {
+      "requirementId": "REQ-02",
+      "title": "Project proposal attached and readable",
+      "status": "met",
+      "reasonCode": "VERIFIED_DOCUMENT",
+      "evidenceIds": [
+        "EV-PROPOSAL"
+      ],
+      "missingItemIds": [],
+      "followUpQuestionIds": []
+    },
+    {
+      "requirementId": "REQ-03",
+      "title": "Reference letter attached and readable",
+      "status": "missing",
+      "reasonCode": "REQUIRED_DOCUMENT_NOT_UPLOADED",
+      "evidenceIds": [],
+      "missingItemIds": [
+        "MI-01"
+      ],
+      "followUpQuestionIds": [
+        "Q-02"
+      ]
+    }
+  ],
+  "missingItems": [
+    {
+      "itemId": "MI-01",
+      "requirementId": "REQ-03",
+      "item": "Reference letter",
+      "fileRef": null,
+      "reason": "required_document_not_uploaded"
+    }
+  ],
+  "followUpQuestions": [
+    {
+      "questionId": "Q-01",
+      "requirementId": "REQ-01",
+      "fileRefs": [
+        "FORM-01",
+        "FILE-TRANSCRIPT"
+      ],
+      "question": "The form says graduation in 2027, but your transcript says 2028. Which year is correct? If 2027 is correct, please upload an updated transcript.",
+      "reason": "conflicting_records",
+      "blocking": true
+    },
+    {
+      "questionId": "Q-02",
+      "requirementId": "REQ-03",
+      "fileRefs": [
+        "FORM-01"
+      ],
+      "question": "Please upload the required reference letter.",
+      "reason": "missing_required_document",
+      "blocking": true
+    }
+  ],
+  "riskFlags": [
+    {
+      "riskId": "RF-01",
+      "code": "CONFLICTING_RECORDS",
+      "severity": "high",
+      "requirementIds": [
+        "REQ-01"
+      ],
+      "fileRefs": [
+        "FORM-01",
+        "FILE-TRANSCRIPT"
+      ],
+      "message": "Graduation year differs between form (2027) and transcript (2028)."
+    }
+  ],
+  "reviewStatus": "needs_correction",
+  "reviewerNote": "Approval blocked: unresolved gaps, conflicts, or unreadable files exist. Trying to approve pending case.",
+  "evidence": [
+    {
+      "evidenceId": "EV-001",
+      "requirementId": "REQ-01",
+      "fileRef": "FORM-01",
+      "fileId": "form_submission",
+      "location": {
+        "type": "form_field",
+        "field": "graduationYear"
+      },
+      "excerpt": "2027",
+      "supports": "candidate",
+      "verified": true
+    },
+    {
+      "evidenceId": "EV-TR-2028",
+      "requirementId": "REQ-01",
+      "fileRef": "FILE-TRANSCRIPT",
+      "fileId": "file_0A5643R",
+      "location": {
+        "type": "text_offset",
+        "page": 1,
+        "startChar": 238,
+        "endChar": 242
+      },
+      "excerpt": "ar Expected Graduation Date: 2028",
+      "supports": "conflict",
+      "verified": true
+    },
+    {
+      "evidenceId": "EV-PROPOSAL",
+      "requirementId": "REQ-02",
+      "fileRef": "FILE-PROJECTPROPOSAL",
+      "fileId": "file_0OH1HY1",
+      "location": {
+        "type": "text_offset",
+        "page": 1,
+        "startChar": 0,
+        "endChar": 60
+      },
+      "excerpt": "PROJECT PROPOSAL Agentic AI Backend Orchestrator for Autonom",
+      "supports": "met",
+      "verified": true
+    }
+  ]
+}

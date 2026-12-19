@@ -1,0 +1,103 @@
+{
+  "requirements": [
+    {
+      "requirementId": "REQ-01",
+      "title": "Graduation year must be 2027",
+      "status": "met",
+      "reasonCode": "VERIFIED",
+      "evidenceIds": [
+        "EV-001",
+        "EV-TR-2027"
+      ],
+      "missingItemIds": [],
+      "followUpQuestionIds": []
+    },
+    {
+      "requirementId": "REQ-02",
+      "title": "Project proposal attached and readable",
+      "status": "met",
+      "reasonCode": "VERIFIED_DOCUMENT",
+      "evidenceIds": [
+        "EV-PROPOSAL"
+      ],
+      "missingItemIds": [],
+      "followUpQuestionIds": []
+    },
+    {
+      "requirementId": "REQ-03",
+      "title": "Reference letter attached and readable",
+      "status": "met",
+      "reasonCode": "VERIFIED_DOCUMENT",
+      "evidenceIds": [
+        "EV-REFERENCE"
+      ],
+      "missingItemIds": [],
+      "followUpQuestionIds": []
+    }
+  ],
+  "missingItems": [],
+  "followUpQuestions": [],
+  "riskFlags": [],
+  "reviewStatus": "ready",
+  "reviewerNote": "All requirements verified. Ready for committee review.",
+  "evidence": [
+    {
+      "evidenceId": "EV-001",
+      "requirementId": "REQ-01",
+      "fileRef": "FORM-01",
+      "fileId": "form_submission",
+      "location": {
+        "type": "form_field",
+        "field": "graduationYear"
+      },
+      "excerpt": "2027",
+      "supports": "candidate",
+      "verified": true
+    },
+    {
+      "evidenceId": "EV-TR-2027",
+      "requirementId": "REQ-01",
+      "fileRef": "FILE-TRANSCRIPT",
+      "fileId": "file_093W9JI",
+      "location": {
+        "type": "text_offset",
+        "page": 1,
+        "startChar": 238,
+        "endChar": 242
+      },
+      "excerpt": "ar Expected Graduation Date: 2027",
+      "supports": "met",
+      "verified": true
+    },
+    {
+      "evidenceId": "EV-PROPOSAL",
+      "requirementId": "REQ-02",
+      "fileRef": "FILE-PROJECTPROPOSAL",
+      "fileId": "file_0OH1HY1",
+      "location": {
+        "type": "text_offset",
+        "page": 1,
+        "startChar": 0,
+        "endChar": 60
+      },
+      "excerpt": "PROJECT PROPOSAL Agentic AI Backend Orchestrator for Autonom",
+      "supports": "met",
+      "verified": true
+    },
+    {
+      "evidenceId": "EV-REFERENCE",
+      "requirementId": "REQ-03",
+      "fileRef": "FILE-REFERENCELETTER",
+      "fileId": "file_083MZ7T",
+      "location": {
+        "type": "text_offset",
+        "page": 1,
+        "startChar": 0,
+        "endChar": 60
+      },
+      "excerpt": "LETTER OF RECOMMENDATION To the Scholarship Selection Commi",
+      "supports": "met",
+      "verified": true
+    }
+  ]
+}
